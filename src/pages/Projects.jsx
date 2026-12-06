@@ -154,7 +154,7 @@ function Projects() {
               </div>
               <p style={{ marginTop: '1rem' }}>
                 <a
-                  href="https://github.com/ntdai95/Resume-Projects/tree/main/Distributed%20Facility%20Reservation%20System"
+                  href="https://github.com/ntdai95/Distributed-Facility-Reservation-System"
                   target="_blank"
                   rel="noreferrer"
                   className="btn primary"
