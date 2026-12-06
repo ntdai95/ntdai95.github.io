@@ -59,7 +59,7 @@ function Projects() {
               </div>
               <p style={{ marginTop: '1rem' }}>
                 <a
-                  href="https://github.com/ntdai95/Resume-Projects/tree/main/Ocean%20Data%20ML%20Platform%20with%20RAG"
+                  href="https://github.com/ntdai95/Ocean-Data-ML-Platform-with-RAG"
                   target="_blank"
                   rel="noreferrer"
                   className="btn primary"
